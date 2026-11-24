@@ -43,7 +43,7 @@ export default function Home() {
         ECAM Solar Endurance Team (ESET) is a brand-new solar race team founded
         by students & teachers at ECAM Brussels.
       </p>
-      <div className="flex flex-row">
+      <div className="my-5 flex flex-row gap-10 sm:my-10">
         <RoundedLink
           src="/join"
           content="Join the Crew"
